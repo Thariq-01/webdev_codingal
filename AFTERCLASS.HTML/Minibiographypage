@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Biography - Ada Lovelace</title>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>Ada Lovelace</h1>
+    <h3><em>The World's First Computer Programmer</em></h3>
+
+    <!-- Introduction Paragraph with Text Formatting -->
+    <h2>Early Life</h2>
+    <p>
+        <strong>Augusta Ada King, Countess of Lovelace</strong>, was born on
+        <mark>December 10, 1815</mark>, in London, England. From a young age, she showed an
+        exceptional talent for <b>mathematics</b> and <i>logic</i>, encouraged by her mother
+        to prevent her from developing the volatile temperament of her famous poet father, Lord Byron.
+    </p>
+
+    <!-- Achievements Paragraph -->
+    <h2>Major Achievements</h2>
+    <p>
+        Ada is best known for her work on Charles Babbage's proposed mechanical general-purpose
+        computer, the <u>Analytical Engine</u>. In 1843, she translated an article about the machine
+        and added her own extensive notes. These notes included what is now recognized as the
+        <strong>first algorithm</strong> intended to be carried out by a machine, making her the
+        world's very first computer programmer.
+    </p>
+
+    <!-- Quotes Section -->
+    <h2>Famous Quotes</h2>
+    <p>
+        Ada Lovelace often described her approach to math and science as <q>poetical science.</q>
+        Here is one of her most famous reflections on imagination and discovery:
+    </p>
+
+    <blockquote>
+        "Imagination is the Discovering Faculty, pre-eminently. It is that which penetrates into
+        the unseen worlds around us, the worlds of Science."
+    </blockquote>
+    <p>— <cite>Ada Lovelace</cite></p>
+
+</body>
+
+</html>
