@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dream School Timetable</title>
+</head>
+<body>
+
+  <!-- Main Heading -->
+  <h1>My Dream School Timetable</h1>
+  <p>Welcome to my ideal school, where learning is fun, creative, and hands-on!</p>
+
+  <hr>
+
+  <!-- 1. Useful Learning Links -->
+  <h2>Useful Learning Links</h2>
+  <p>Explore these helpful websites for daily study and practice:</p>
+  <ul>
+    <li><a href="https://khanacademy.org" target="_blank">Khan Academy</a> – Free lessons in math and science</li>
+    <li><a href="https://nationalgeographic.com" target="_blank">National Geographic</a> – Geography, nature, and history</li>
+    <li><a href="https://mit.edu" target="_blank">Scratch</a> – Interactive coding and game design</li>
+  </ul>
+
+  <hr>
+
+  <!-- 2. Morning Routine (Ordered List) -->
+  <h2>My Morning Routine</h2>
+  <ol>
+    <li>Wake up at 7:00 AM and stretch</li>
+    <li>Brush teeth and get dressed</li>
+    <li>Eat a healthy breakfast</li>
+    <li>Pack my school bag and water bottle</li>
+    <li>Take the electric school bus at 8:15 AM</li>
+  </ol>
+
+  <hr>
+
+  <!-- 3. Dream School Features (Unordered List) -->
+  <h2>Dream School Features</h2>
+  <ul>
+    <li>Rooftop garden and outdoor reading lounge</li>
+    <li>Robotics and 3D printing lab</li>
+    <li>Indoor swimming pool and basketball court</li>
+    <li>No homework on weekends</li>
+    <li>Fresh fruit and smoothie bar in the cafeteria</li>
+  </ul>
+
+  <hr>
+
+  <!-- 4. Subject Descriptions (Description List) -->
+  <h2>Subject Descriptions</h2>
+  <dl>
+    <dt><strong>Space &amp; Astronomy</strong></dt>
+    <dd>Study planets, stars, and rockets using the school planetarium.</dd>
+
+    <dt><strong>Game Development</strong></dt>
+    <dd>Learn HTML, CSS, and Python by building mini video games.</dd>
+
+    <dt><strong>Culinary Arts</strong></dt>
+    <dd>Learn nutrition and how to cook dishes from around the world.</dd>
+
+    <dt><strong>Environmental Science</strong></dt>
+    <dd>Work in the rooftop greenhouse to learn sustainable farming.</dd>
+  </dl>
+
+  <hr>
+
+  <!-- 5. Dream School Timetable (Table 1) -->
+  <h2>Weekly School Timetable</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Time</th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>9:00 AM - 10:00 AM</td>
+        <td>Space &amp; Astronomy</td>
+        <td>Game Development</td>
+        <td>Mathematics</td>
+        <td>Space &amp; Astronomy</td>
+        <td>Game Development</td>
+      </tr>
+      <tr>
+        <td>10:00 AM - 11:00 AM</td>
+        <td>Mathematics</td>
+        <td>Environmental Science</td>
+        <td>Culinary Arts</td>
+        <td>Mathematics</td>
+        <td>Creative Writing</td>
+      </tr>
+      <tr>
+        <td>11:00 AM - 12:00 PM</td>
+        <td colspan="5" align="center"><strong>Lunch &amp; Outdoor Break</strong></td>
+      </tr>
+      <tr>
+        <td>12:00 PM - 1:30 PM</td>
+        <td>Robotics Lab</td>
+        <td>Sports &amp; Swimming</td>
+        <td>Art &amp; Music</td>
+        <td>Environmental Science</td>
+        <td>Club Activities</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr>
+
+  <!-- 6. Favourite Activities Table (Table 2) -->
+  <h2>My Favourite School Activities</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Activity</th>
+        <th>Day</th>
+        <th>Location</th>
+        <th>Why I Love It</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Robotics Club</td>
+        <td>Monday</td>
+        <td>Innovation Lab</td>
+        <td>We build and race mini robots with friends.</td>
+      </tr>
+      <tr>
+        <td>Swimming</td>
+        <td>Tuesday</td>
+        <td>Indoor Pool</td>
+        <td>Great exercise and super refreshing after lunch.</td>
+      </tr>
+      <tr>
+        <td>Cooking Workshop</td>
+        <td>Wednesday</td>
+        <td>Culinary Kitchen</td>
+        <td>We get to eat the snacks we bake!</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
