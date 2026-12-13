@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Media Adventure</title>
+</head>
+<body>
+
+  <h1>My Media Adventure</h1>
+  <p>Welcome to my multimedia webpage showcasing images, audio, video, and embedded content.</p>
+
+  <!-- 1. Image Element -->
+  <h2>1. Photo Snapshot</h2>
+<img src="adventure.jpg" alt="Description of the picture">
+  <!-- 2. Audio Element -->
+  <h2>2. Soundtrack & Voiceover</h2>
+  <audio controls>
+    <source src="soundtrack.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- 3. Video Element -->
+  <h2>3. Adventure Highlight Clip</h2>
+  <video width="500" controls>
+    <source src="highlight.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- 4. Iframe Embedding -->
+  <h2>4. Explore More (Embedded Media)</h2>
+  <iframe 
+    width="560" 
+    height="315" 
+    src="https://youtube.com" 
+    title="Embedded Video Player" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+
+</body>
+</html>
