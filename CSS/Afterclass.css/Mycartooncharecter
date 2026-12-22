@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cartoon Character Card</title>
+
+    <!-- 1. Internal CSS to style the page -->
+    <style>
+        /* Element selector */
+        body {
+            background-color: #e0f7fa;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Class selector */
+        .card {
+            background-color: #ffffff;
+            border: 3px solid #cc8814;
+            border-radius: 15px;
+            width: 320px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        /* ID selector */
+        #character-name {
+            color: #0c97ce;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Class selector for subheadings */
+        .label {
+            color: #006064;
+            font-weight: bold;
+        }
+
+        /* Element selector for paragraphs */
+        p {
+            color: #22cd0f;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1 id="character-name">Cyborg</h1>
+        
+        <p><span class="label">Show:</span> Teen Titans</p>
+        <p><span class="label">Special Ability:</span> Robot arsenal</p>
+        
+        <!-- 2. Inline CSS to style one paragraph -->
+        <p style="color: #0dac45; font-weight: bold; background-color: #e3f2fd; padding: 10px; border-radius: 8px;">
+            "I am a robot  from 2034  sent back in time to help the titans!"
+        </p>
+    </div>
+
+</body>
+</html>
